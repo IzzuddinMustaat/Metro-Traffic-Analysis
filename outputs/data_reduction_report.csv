@@ -1,0 +1,31 @@
+Stage,Removed Item,Count,Reason
+Row filtering,Invalid/missing date_time records,0,A valid date is required for time-based traffic analysis.
+Row filtering,Records outside study period,0,Only records from 2012-10-02 to 2018-09-30 are included.
+Row filtering,Negative temperature,0,Invalid values in temp are excluded.
+Row filtering,Negative rainfall,0,Invalid values in rain_1h are excluded.
+Row filtering,Negative snowfall,0,Invalid values in snow_1h are excluded.
+Row filtering,Negative traffic volume,0,Invalid values in traffic_volume are excluded.
+Row filtering,Cloud coverage outside 0-100,0,Invalid values in clouds_all are excluded.
+Attribute filtering,snow_1h,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Christmas Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Columbus Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Independence Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Labor Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Martin Luther King Jr Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Memorial Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_New Years Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_State Fair,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Thanksgiving Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Veterans Day,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,holiday_Washingtons Birthday,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,weather_main_Drizzle,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,weather_main_Fog,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,weather_main_Haze,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,weather_main_Smoke,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,weather_main_Squall,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,weather_main_Thunderstorm,1,Near-constant attribute: at least 95% of values are identical.
+Attribute filtering,snow_1h_scaled,1,Near-constant attribute: at least 95% of values are identical.
+Correlation filtering,temp_scaled,1,Highly correlated with another attribute (|r| = 1.0000 > 0.90). Pair: temp and temp_scaled.
+Correlation filtering,rain_1h_scaled,1,Highly correlated with another attribute (|r| = 1.0000 > 0.90). Pair: rain_1h and rain_1h_scaled.
+Correlation filtering,clouds_all_scaled,1,Highly correlated with another attribute (|r| = 1.0000 > 0.90). Pair: clouds_all and clouds_all_scaled.
+Correlation filtering,traffic_volume_scaled,1,Highly correlated with another attribute (|r| = 1.0000 > 0.90). Pair: traffic_volume and traffic_volume_scaled.

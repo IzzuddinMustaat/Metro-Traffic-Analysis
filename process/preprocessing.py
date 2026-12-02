@@ -81,10 +81,10 @@ if "date_time" in df.columns:
         print("Rows removed due to invalid/missing dates:", invalid_dates)
         df = df.dropna(subset=["date_time"])
 
+
 # ------------------------------------------------------------
 # 2. REMOVE DUPLICATE RECORDS
 # ------------------------------------------------------------
-
 print("\n========== DUPLICATE RECORDS ==========")
 
 duplicates_before = df.duplicated().sum()
