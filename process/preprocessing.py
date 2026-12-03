@@ -5,10 +5,9 @@ import seaborn as sns
 import os
 
 
-# ============================================================
 # TASK 2.1: DATA CLEANING
-# ============================================================
 
+#the data save at metro_traffic_cleaned.csv  
 
 DATA_PATH = "dataset/Metro_Interstate_Traffic_Volume.csv"
 df = pd.read_csv(DATA_PATH)

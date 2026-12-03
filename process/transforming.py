@@ -5,6 +5,9 @@
 # Metro Interstate Traffic Volume
 # ============================================================
 
+#the data save at metro_traffic_transformed.csv
+
+
 import pandas as pd
 import numpy as np
 import os

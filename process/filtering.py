@@ -14,7 +14,7 @@ import os
 # ------------------------------------------------------------
 
 INPUT_PATH = "outputs/metro_traffic_transformed.csv"
-OUTPUT_PATH = "outputs/metro_traffic_reduced.csv"
+OUTPUT_PATH = "outputs/metro_traffic_reduced.csv"#save the data at this file location
 REPORT_PATH = "outputs/data_reduction_report.csv"
 
 if not os.path.exists(INPUT_PATH):

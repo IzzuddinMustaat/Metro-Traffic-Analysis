@@ -13,6 +13,9 @@ import os
 from sklearn.preprocessing import StandardScaler
 from sklearn.decomposition import PCA
 
+#last step in cleaning the data
+#the data is save at the 
+
 # ------------------------------------------------------------
 # 1. LOAD REDUCED DATASET
 # ------------------------------------------------------------

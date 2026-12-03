@@ -1,3 +1,5 @@
+#check if the data can be read or not
+
 # 1. Import libraries
 
 import pandas as pd
