@@ -1,0 +1,5 @@
+Pre-processing Stage,Number of Records,Number of Attributes
+Raw,48204,9
+Cleaned,48187,9
+Transformed,48187,39
+Reduced (PCA),48187,16
