@@ -1,0 +1,4 @@
+Step,Details,Rows Before,Rows After,Columns Before,Columns After,Rows Removed,Columns Removed
+Row Filtering,"Removed invalid dates, records outside the study period, negative physical values and invalid cloud percentages.",48187,48187,39,39,0,0
+Attribute Filtering,"Removed identifier columns, columns with more than 40% missing values, constant columns and near-constant columns.",48187,48187,39,20,0,19
+Correlation Filtering,"Removed one attribute from numeric pairs with absolute correlation greater than 0.90, while preserving traffic_volume.",48187,48187,20,16,0,4
