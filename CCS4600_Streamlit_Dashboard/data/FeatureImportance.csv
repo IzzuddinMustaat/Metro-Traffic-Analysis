@@ -1,0 +1,13 @@
+feature,importance
+hour,0.8869264207282384
+is_weekend,0.1006201167632239
+day_of_week,0.0083797844728789
+month,0.0018273627057315
+rain_1h,0.0011868023235196
+temp,0.0010434334275303
+clouds_all,1.6079578877134327e-05
+weather_main_Clear,0.0
+weather_main_Clouds,0.0
+weather_main_Mist,0.0
+weather_main_Rain,0.0
+weather_main_Snow,0.0
